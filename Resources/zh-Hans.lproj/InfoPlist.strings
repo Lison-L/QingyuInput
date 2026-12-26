@@ -1,0 +1,5 @@
+"com.leeson.inputmethod.qingyu" = "轻语输入法";
+"com.leeson.inputmethod.qingyu.Hans" = "轻语拼音";
+CFBundleName = "轻语输入法";
+CFBundleDisplayName = "轻语输入法";
+

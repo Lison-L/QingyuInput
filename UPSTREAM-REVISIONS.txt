@@ -1,0 +1,3 @@
+rime-ice commit: 1b6b7d8f02889df9a7fb17e6597bcb4b3835c8f9
+wanxiang-lts-zh-hans.gram sha256: f524299e34277883f36068ec2cd036bac91d16656c39f66279c91408aa0a742b
+librime: 1.17.0_2 (Homebrew)

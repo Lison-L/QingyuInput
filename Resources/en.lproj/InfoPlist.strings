@@ -1,0 +1,5 @@
+"com.leeson.inputmethod.qingyu" = "Qingyu Input";
+"com.leeson.inputmethod.qingyu.Hans" = "Qingyu Pinyin";
+CFBundleName = "Qingyu Input";
+CFBundleDisplayName = "Qingyu Input";
+
